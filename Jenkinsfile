@@ -5,7 +5,7 @@
 // 4. Test                    -> maven_jenkins_1
 // 5. Package                 -> maven_jenkins_1
 // 6. Archive                 -> maven_jenkins_1
-// 7. Push to Nexus           -> maven_jenkins_2_cha
+// 7. Push to Nexus           -> maven_jenkins_2_changed_1
 // 8. Approve Production Deploy -> agent none (sends email & waits for approval)
 // 9. Deploy to Tomcat        -> maven_jenkins_3
 
