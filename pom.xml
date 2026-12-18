@@ -89,13 +89,13 @@
 	    <repository>
 	      <id>nexus</id>
 	      <name>Isaac Releases Nexus Repository</name>
-	      <url>http://13.60.51.90:8081/repository/NanaRelease/</url>
+	      <url>http://13.51.160.81:8081/repository/NanaRelease/</url>
 	    </repository>
 	    
 	    <snapshotRepository>
 	      <id>nexus</id>
 	      <name>Isaac Snapshot Nexus Repository </name>
-	      <url>http://13.60.51.90:8081:8081/repository/gcbSnapshot/</url>
+	      <url>http://13.51.160.81:8081:8081/repository/gcbSnapshot/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
@@ -142,7 +142,7 @@
 			    <artifactId>tomcat7-maven-plugin</artifactId>
 			    <version>2.2</version>
 			    <configuration>
-				<url>http://51.20.185.225:8080/manager/text</url>
+				<url>http://16.171.129.12:8080/manager/text</url>
 				<server>Tomcat_Server</server>
 				<path>/projects</path>
 			    </configuration>
