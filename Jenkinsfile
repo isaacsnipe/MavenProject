@@ -41,7 +41,7 @@ pipeline {
         // STAGE 1: GitHub Checkout (on Maven_server_Agent_1)
         stage('Git Checkout') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Jenkins_Worker1'
             }
             steps {
                 echo 'Downloading source code from GitHub'
@@ -53,7 +53,7 @@ pipeline {
         // STAGE 2: Maven Clean (on Maven_server_Agent_1)
         stage('Clean') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Jenkins_Worker1'
             }
             steps {
                 echo 'Cleaning previous Maven builds'
@@ -64,7 +64,7 @@ pipeline {
         // STAGE 3: Compile Java Source Code (on Maven_server_Agent_1)
         stage('Compile') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Jenkins_Worker2'
             }
             steps {
                 echo 'Compiling Java source code'
@@ -75,7 +75,7 @@ pipeline {
         // STAGE 4: Run Unit Tests (on Maven_server_Agent_1)
         stage('Test') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Jenkins_Worker2'
             }
             steps {
                 echo 'Running unit tests'
@@ -86,7 +86,7 @@ pipeline {
         // STAGE 5: Package Application (on Maven_server_Agent_1)
         stage('Package') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Main_worker'
             }
             steps {
                 echo 'Packaging application into WAR file'
@@ -97,7 +97,7 @@ pipeline {
         // STAGE 6: Archive WAR Artifact & Stash for Other Agents (on Maven_server_Agent_1)
         stage('Archive') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Main_worker'
             }
             steps {
                 echo 'Archiving generated WAR file'
@@ -113,7 +113,7 @@ pipeline {
         // STAGE 7: Push WAR Artifact to Nexus (on Maven_server_Agent_1)
         stage('Push to Nexus') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Main_worker'
             }
             steps {
                 echo 'Publishing WAR artifact to Nexus Repository'
@@ -182,7 +182,7 @@ ${BUILD_URL}console
         // STAGE 9: Deploy to Tomcat (on Maven_server_Agent_1)
         stage('Deploy to Tomcat') {
             agent {
-                label 'Maven_server_Agent_1'
+                label 'Main_worker'
             }
             steps {
                 echo 'Deploying WAR file to Apache Tomcat'
