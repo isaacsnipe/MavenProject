@@ -25,11 +25,11 @@ pipeline {
         MAVEN_HOME = '/opt/apache-maven-3.9.16'
         PATH = "${MAVEN_HOME}/bin:${env.PATH}"
 
-        NEXUS_URL = 'http://13.60.51.90:8081'
+        NEXUS_URL = 'http://13.51.160.81:8081'
         NEXUS_RELEASES_REPO = 'NanaRelease'
         NEXUS_SNAPSHOTS_REPO = 'NanaSnapshot'
 
-        TOMCAT_HOST = '51.20.185.225'
+        TOMCAT_HOST = '16.171.129.12'
         TOMCAT_USER = 'tomcat'
         TOMCAT_WEBAPPS_DIR = '/opt/apache-tomcat-9.0.124/webapps'
 
